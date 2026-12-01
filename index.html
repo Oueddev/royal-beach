@@ -81,6 +81,7 @@ section{padding:104px 0}
 .room:hover{transform:translateY(-5px);box-shadow:0 22px 50px rgba(18,32,31,.1)}
 .room .img{aspect-ratio:4/3;position:relative;background:linear-gradient(140deg,#DCD1BF,#C7B79C 60%,#B7A488);display:grid;place-items:center;overflow:hidden}
 .room .img span{position:relative;z-index:2;background:rgba(255,255,255,.82);padding:6px 11px;font-size:10.5px;letter-spacing:.14em;text-transform:uppercase;color:#6C5C42}
+.room .img img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;z-index:1}
 .room .img::after{content:"";position:absolute;inset:0;background:repeating-linear-gradient(45deg,rgba(255,255,255,.3) 0 9px,transparent 9px 18px)}
 .room .body{padding:24px;display:flex;flex-direction:column;gap:11px;flex:1}
 .room h3{font-size:25px}
@@ -235,7 +236,7 @@ footer{padding-bottom:86px}
     </div>
     <div class="rooms">
       <article class="room rv">
-        <div class="img"><span>Photo à venir</span></div>
+        <div class="img"><img src="assets/chambre.jpg" alt="Chambre du Royal Beach Hotel" loading="lazy"></div>
         <div class="body">
           <h3>Standard</h3>
           <p>La chambre de base, sans mauvaise surprise : lit double, bureau, salle de bains privative.</p>
@@ -309,15 +310,15 @@ footer{padding-bottom:86px}
   <div class="wrap">
     <div class="head rv">
       <div><p class="kick">Galerie</p><h2>L'hôtel, sans retouche.</h2></div>
-      <p>Une seule photo réelle pour l'instant : la façade. Les autres seront prises sur place, avec la lumière de Ouagadougou.</p>
+      <p>La réception, les chambres, la table, la piscine. Ce sont les photos de l'hôtel, telles quelles.</p>
     </div>
     <div class="gal rv">
       <figure class="wide"><img src="assets/facade.jpg" alt="Façade et enseigne du Royal Beach Hotel" loading="lazy"><figcaption>Façade · Dassasgo</figcaption></figure>
-      <figure><figcaption>Réception</figcaption></figure>
-      <figure><figcaption>Piscine</figcaption></figure>
-      <figure><figcaption>Chambre standard</figcaption></figure>
-      <figure><figcaption>Restaurant</figcaption></figure>
-      <figure><figcaption>Bar</figcaption></figure>
+      <figure><img src="assets/reception.jpg" alt="Réception du Royal Beach Hotel" loading="lazy"><figcaption>Réception</figcaption></figure>
+      <figure><img src="assets/piscine.jpg" alt="Piscine extérieure du Royal Beach Hotel" loading="lazy"><figcaption>Piscine</figcaption></figure>
+      <figure><img src="assets/chambre.jpg" alt="Chambre climatisée" loading="lazy"><figcaption>Chambre</figcaption></figure>
+      <figure><img src="assets/restaurant.jpg" alt="Salle de restaurant de l'hôtel" loading="lazy"><figcaption>Restaurant</figcaption></figure>
+      <figure><img src="assets/couloir.jpg" alt="Couloir des chambres" loading="lazy"><figcaption>Couloir</figcaption></figure>
     </div>
   </div>
 </section>
