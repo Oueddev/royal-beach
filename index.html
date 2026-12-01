@@ -3,429 +3,457 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Royal Beach Hotel — Dassasgo, Ouagadougou | Réservation directe</title>
-<meta name="description" content="Royal Beach Hotel, Dassasgo, Ouagadougou : 129 chambres, piscine extérieure, restaurant, deux bars, salles de conférence. Réservez directement, sans commission.">
-<meta name="theme-color" content="#0B3B3C">
+<title>Royal Beach Hotel — 129 chambres à Dassasgo, Ouagadougou</title>
+<meta name="description" content="Royal Beach Hotel, Dassasgo, Ouagadougou : 129 chambres, piscine extérieure, restaurant, bars, salles de conférence. Réservation directe par téléphone, sans commission.">
+<meta name="theme-color" content="#0E1013">
 <link rel="canonical" href="https://oueddev.github.io/royal-beach/">
+<link rel="icon" href="assets/icon.svg" type="image/svg+xml">
+<link rel="manifest" href="manifest.json">
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="Royal Beach Hotel">
 <meta property="og:locale" content="fr_BF">
 <meta property="og:title" content="Royal Beach Hotel — Dassasgo, Ouagadougou">
-<meta property="og:description" content="129 chambres, piscine, restaurant, salles de conférence. Réservation directe auprès de l'hôtel.">
+<meta property="og:description" content="129 chambres, piscine, restaurant, salles de conférence. Réservation directe, sans commission.">
 <meta property="og:url" content="https://oueddev.github.io/royal-beach/">
 <meta property="og:image" content="https://oueddev.github.io/royal-beach/assets/facade.jpg">
 <meta name="twitter:card" content="summary_large_image">
 <script type="application/ld+json">
-{"@context":"https://schema.org","@type":"Hotel","name":"Royal Beach Hotel","description":"Hôtel de 129 chambres à Dassasgo, Ouagadougou, avec piscine extérieure, restaurant, bars et salles de conférence.","url":"https://oueddev.github.io/royal-beach/","telephone":"+22625365222","priceRange":"Sur demande","numberOfRooms":129,"address":{"@type":"PostalAddress","streetAddress":"Dassasgo, échangeur de l'Est","addressLocality":"Ouagadougou","addressCountry":"BF"},"areaServed":"Ouagadougou","currenciesAccepted":"XOF","amenityFeature":[{"@type":"LocationFeatureSpecification","name":"Piscine extérieure","value":true},{"@type":"LocationFeatureSpecification","name":"Restaurant","value":true},{"@type":"LocationFeatureSpecification","name":"Wi-Fi gratuit","value":true},{"@type":"LocationFeatureSpecification","name":"Parking gratuit","value":true}]}
+{"@context":"https://schema.org","@type":"Hotel","name":"Royal Beach Hotel","description":"Hôtel de 129 chambres à Dassasgo, Ouagadougou : piscine extérieure, restaurant, bars, salles de conférence.","url":"https://oueddev.github.io/royal-beach/","telephone":"+22625365222","priceRange":"Sur demande","numberOfRooms":129,"address":{"@type":"PostalAddress","streetAddress":"Dassasgo, échangeur de l'Est","addressLocality":"Ouagadougou","addressCountry":"BF"},"areaServed":"Ouagadougou","currenciesAccepted":"XOF","aggregateRating":{"@type":"AggregateRating","ratingValue":"4.0","reviewCount":"1087"},"amenityFeature":[{"@type":"LocationFeatureSpecification","name":"Piscine extérieure","value":true},{"@type":"LocationFeatureSpecification","name":"Restaurant","value":true},{"@type":"LocationFeatureSpecification","name":"Wi-Fi gratuit","value":true},{"@type":"LocationFeatureSpecification","name":"Parking gratuit","value":true},{"@type":"LocationFeatureSpecification","name":"Réception 24h/24","value":true}]}
 </script>
 <style>
 :root{
---ink:#12201F;--muted:#5F6B68;--paper:#FBF9F5;--sand:#EFE6D8;--line:rgba(18,32,31,.13);
---teal:#0B3B3C;--teal-2:#12504F;--gold:#C8A96A;--r:2px;
---serif:"Iowan Old Style","Palatino Linotype",Palatino,Georgia,serif;
---sans:-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,Helvetica,Arial,sans-serif;
+--bg:#0E1013;--bg2:#15181D;--card:#191D23;--line:rgba(255,255,255,.09);
+--ink:#F4F1EC;--mut:#9AA1AA;--copper:#C9764B;--copper2:#E08F63;--mint:#7FD1AE;
+--disp:"Futura","Avenir Next","Segoe UI",Helvetica,Arial,sans-serif;
+--text:-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,Helvetica,Arial,sans-serif;
+--r:14px;
 }
 *{box-sizing:border-box}
 html{scroll-behavior:smooth}
-body{margin:0;background:var(--paper);color:var(--ink);font-family:var(--sans);line-height:1.6;-webkit-font-smoothing:antialiased}
-h1,h2,h3,h4{font-family:var(--serif);font-weight:400;line-height:1.08;margin:0;letter-spacing:-.01em}
+body{margin:0;background:var(--bg);color:var(--ink);font-family:var(--text);line-height:1.6;-webkit-font-smoothing:antialiased}
+h1,h2,h3{font-family:var(--disp);font-weight:600;letter-spacing:-.02em;line-height:1.06;margin:0}
 a{color:inherit;text-decoration:none}
 img{display:block;max-width:100%}
-.wrap{width:min(1240px,90vw);margin:0 auto}
-.demo{background:var(--gold);color:#2A2107;text-align:center;font-size:12px;font-weight:600;letter-spacing:.04em;padding:7px 14px}
-header{position:sticky;top:0;z-index:60;background:rgba(251,249,245,.9);backdrop-filter:blur(14px);transition:.3s;border-bottom:1px solid transparent}
-header.on{border-color:var(--line)}
-.nav{display:flex;align-items:center;gap:34px;height:82px}
-.brand{margin-right:auto;display:flex;align-items:baseline;gap:12px}
-.brand b{font-family:var(--serif);font-size:21px;letter-spacing:.13em;font-weight:400}
-.brand i{font-style:normal;font-size:9.5px;letter-spacing:.34em;text-transform:uppercase;color:var(--muted)}
-.links{display:flex;gap:26px;font-size:13px;letter-spacing:.07em;text-transform:uppercase}
-.links a{padding:4px 0;border-bottom:1px solid transparent;transition:.2s}
-.links a:hover{border-color:var(--gold)}
-.btn{display:inline-flex;align-items:center;justify-content:center;gap:9px;border:0;cursor:pointer;font:inherit;font-size:13px;font-weight:600;letter-spacing:.1em;text-transform:uppercase;padding:15px 26px;background:var(--teal);color:#F7F1E6;transition:.25s}
-.btn:hover{background:var(--teal-2)}
-.btn.line{background:transparent;color:var(--teal);border:1px solid rgba(11,59,60,.35)}
-.btn.line:hover{background:rgba(11,59,60,.06)}
-.btn.gold{background:var(--gold);color:#241C05}
-.btn.gold:hover{background:#D4B87D}
-.btn.sm{padding:11px 18px;font-size:11.5px}
-.hero{position:relative;min-height:calc(100vh - 82px);display:flex;align-items:flex-end;color:#FBF6EC;overflow:hidden}
-.hero img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:center 42%;transform:scale(1.03);animation:slow 22s ease-in-out infinite alternate}
-@keyframes slow{to{transform:scale(1.12)}}
-.hero::after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,rgba(8,32,33,.42) 0%,rgba(8,32,33,.18) 38%,rgba(8,32,33,.86) 100%)}
-.hero-in{position:relative;z-index:2;padding:70px 0 74px;width:100%}
-.eyebrow{font-size:11px;letter-spacing:.32em;text-transform:uppercase;color:#EAD6AE;margin:0 0 20px}
-.hero h1{font-size:clamp(40px,6.6vw,86px);max-width:15ch}
-.hero p{max-width:50ch;margin:22px 0 0;font-size:16px;color:rgba(251,246,236,.86);font-weight:300}
-.hero-cta{display:flex;gap:14px;flex-wrap:wrap;margin-top:34px}
-.scroll-cue{position:absolute;right:5vw;bottom:34px;z-index:2;font-size:10px;letter-spacing:.3em;text-transform:uppercase;color:rgba(251,246,236,.65);writing-mode:vertical-rl}
-.book{position:relative;z-index:10;margin-top:-58px}
-.book form{background:#fff;padding:20px;display:grid;grid-template-columns:repeat(4,1fr) auto;gap:12px;align-items:end;box-shadow:0 26px 70px rgba(18,32,31,.16);border:1px solid rgba(18,32,31,.05)}
-.f{display:flex;flex-direction:column;gap:7px;min-width:0}
-.f label{font-size:9.5px;letter-spacing:.18em;text-transform:uppercase;color:var(--muted);font-weight:600}
-.f input,.f select{font:inherit;font-size:14px;padding:11px 12px;border:1px solid var(--line);background:#FBFAF7;color:var(--ink);width:100%;border-radius:0}
-.f input:focus,.f select:focus{outline:2px solid rgba(200,169,106,.5);border-color:var(--gold)}
-section{padding:104px 0}
-.kick{font-size:10.5px;letter-spacing:.26em;text-transform:uppercase;color:#8A6F3E;font-weight:700;margin:0 0 16px}
-.head{display:flex;justify-content:space-between;align-items:flex-end;gap:40px;margin-bottom:52px;flex-wrap:wrap}
-.head h2{font-size:clamp(30px,4.2vw,52px);max-width:18ch}
-.head p{margin:14px 0 0;color:var(--muted);max-width:46ch;font-size:15.5px}
-.intro{display:grid;grid-template-columns:1.1fr .9fr;gap:70px;align-items:center}
-.intro p{color:var(--muted);font-size:16px;margin:0 0 18px}
-.stats{display:grid;grid-template-columns:1fr 1fr;gap:1px;background:var(--line);border:1px solid var(--line)}
-.stat{background:var(--paper);padding:26px 22px}
-.stat b{display:block;font-family:var(--serif);font-size:34px;line-height:1}
-.stat span{font-size:11.5px;letter-spacing:.1em;text-transform:uppercase;color:var(--muted)}
-.rooms{display:grid;grid-template-columns:repeat(3,1fr);gap:26px}
-.room{background:#fff;border:1px solid var(--line);display:flex;flex-direction:column;transition:.3s}
-.room:hover{transform:translateY(-5px);box-shadow:0 22px 50px rgba(18,32,31,.1)}
-.room .img{aspect-ratio:4/3;position:relative;background:linear-gradient(140deg,#DCD1BF,#C7B79C 60%,#B7A488);display:grid;place-items:center;overflow:hidden}
-.room .img span{position:relative;z-index:2;background:rgba(255,255,255,.82);padding:6px 11px;font-size:10.5px;letter-spacing:.14em;text-transform:uppercase;color:#6C5C42}
-.room .img img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;z-index:1}
-.room .img::after{content:"";position:absolute;inset:0;background:repeating-linear-gradient(45deg,rgba(255,255,255,.3) 0 9px,transparent 9px 18px)}
-.room .body{padding:24px;display:flex;flex-direction:column;gap:11px;flex:1}
-.room h3{font-size:25px}
-.room p{margin:0;color:var(--muted);font-size:14px}
-.tags{display:flex;flex-wrap:wrap;gap:6px;margin-top:2px}
-.tag{font-size:10.5px;letter-spacing:.06em;text-transform:uppercase;color:#3E5754;border:1px solid rgba(11,59,60,.18);padding:4px 9px}
-.price{margin-top:auto;padding-top:16px;border-top:1px solid var(--line);display:flex;justify-content:space-between;align-items:center;gap:10px}
-.price b{font-family:var(--serif);font-size:18px;font-weight:400}
-.price small{display:block;font-size:11px;color:var(--muted)}
-.band{background:var(--teal);color:#EDE3D2}
-.band .kick{color:var(--gold)}
-.band .head p{color:rgba(237,227,210,.72)}
-.exp{display:grid;grid-template-columns:repeat(3,1fr);gap:26px}
-.exp article{border-top:1px solid rgba(237,227,210,.25);padding-top:22px}
-.exp h3{font-size:26px;color:#FBF6EC}
-.exp p{color:rgba(237,227,210,.72);font-size:14.5px;margin:10px 0 0}
-.exp .n{font-size:11px;letter-spacing:.24em;color:var(--gold);margin-bottom:16px;display:block}
-.gal{display:grid;grid-template-columns:repeat(4,1fr);grid-auto-rows:180px;gap:12px}
-.gal figure{margin:0;position:relative;overflow:hidden;background:linear-gradient(140deg,#DDD2C0,#C9B99E)}
+.wrap{width:min(1280px,92vw);margin:0 auto}
+.demo{background:var(--copper);color:#171008;font-size:11.5px;font-weight:700;letter-spacing:.06em;text-align:center;padding:6px 12px;text-transform:uppercase}
+header{position:sticky;top:0;z-index:80;background:rgba(14,16,19,.72);backdrop-filter:blur(16px);border-bottom:1px solid transparent;transition:.3s}
+header.stuck{border-color:var(--line);background:rgba(14,16,19,.94)}
+.nav{display:flex;align-items:center;gap:30px;height:74px}
+.logo{display:flex;align-items:center;gap:11px;margin-right:auto}
+.logo .m{width:38px;height:38px;border-radius:11px;background:linear-gradient(150deg,var(--copper),#8B4B2C);display:grid;place-items:center;font-family:var(--disp);font-weight:700;font-size:14px;letter-spacing:.04em;color:#160F0A}
+.logo b{font-family:var(--disp);font-size:15px;letter-spacing:.16em;font-weight:600}
+.logo small{display:block;font-size:9.5px;letter-spacing:.2em;color:var(--mut);text-transform:uppercase}
+.nav a.lk{font-size:13.5px;color:#C9CED5;padding:6px 0;border-bottom:1px solid transparent;transition:.2s}
+.nav a.lk:hover{color:#fff;border-color:var(--copper)}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;border:0;cursor:pointer;font:inherit;font-weight:650;font-size:13.5px;padding:13px 22px;border-radius:999px;background:var(--copper);color:#17100A;transition:.22s}
+.btn:hover{background:var(--copper2);transform:translateY(-1px)}
+.btn.ghost{background:transparent;color:var(--ink);border:1px solid rgba(255,255,255,.22)}
+.btn.ghost:hover{background:rgba(255,255,255,.07);transform:none}
+.btn.sm{padding:10px 17px;font-size:12.5px}
+.hero{position:relative;padding:56px 0 0;overflow:hidden}
+.hero::before{content:"";position:absolute;top:-200px;right:-160px;width:620px;height:620px;background:radial-gradient(circle,rgba(201,118,75,.22),transparent 62%);z-index:0}
+.hero-grid{position:relative;z-index:1;display:grid;grid-template-columns:1.05fr .95fr;gap:54px;align-items:center}
+.tag{display:inline-flex;align-items:center;gap:8px;font-size:11px;letter-spacing:.16em;text-transform:uppercase;color:var(--mint);border:1px solid rgba(127,209,174,.3);background:rgba(127,209,174,.07);padding:7px 13px;border-radius:999px;margin-bottom:22px}
+.tag i{width:6px;height:6px;border-radius:50%;background:var(--mint);font-style:normal}
+h1{font-size:clamp(42px,5.6vw,74px)}
+h1 em{font-style:normal;color:var(--copper)}
+.hero p.sub{color:#B7BEC7;font-size:16.5px;max-width:46ch;margin:20px 0 0}
+.hero-cta{display:flex;gap:12px;flex-wrap:wrap;margin-top:30px}
+.collage{display:grid;grid-template-columns:1fr 1fr;grid-template-rows:200px 200px;gap:12px}
+.collage figure{margin:0;border-radius:var(--r);overflow:hidden;position:relative}
+.collage figure:first-child{grid-row:span 2}
+.collage img{width:100%;height:100%;object-fit:cover;transition:.7s}
+.collage figure:hover img{transform:scale(1.06)}
+.collage figcaption{position:absolute;left:10px;bottom:9px;font-size:10px;letter-spacing:.12em;text-transform:uppercase;background:rgba(10,12,15,.72);padding:5px 9px;border-radius:6px;color:#E7E2DA}
+.booking{margin-top:46px;position:relative;z-index:2}
+.bform{background:linear-gradient(180deg,#1D222A,#171B21);border:1px solid var(--line);border-radius:18px;padding:16px;display:grid;grid-template-columns:repeat(4,1fr) auto;gap:10px;align-items:end;box-shadow:0 30px 70px rgba(0,0,0,.45)}
+.f{display:flex;flex-direction:column;gap:6px;min-width:0}
+.f label{font-size:9.5px;letter-spacing:.16em;text-transform:uppercase;color:var(--mut);font-weight:700}
+.f input,.f select{font:inherit;font-size:14px;padding:12px;border:1px solid rgba(255,255,255,.12);border-radius:10px;background:#101318;color:var(--ink);width:100%}
+.f input:focus,.f select:focus{outline:2px solid rgba(201,118,75,.45);border-color:var(--copper)}
+section{padding:92px 0}
+.kick{font-size:10.5px;letter-spacing:.24em;text-transform:uppercase;color:var(--copper);font-weight:700;margin:0 0 14px}
+.head{display:flex;justify-content:space-between;align-items:flex-end;gap:36px;margin-bottom:44px;flex-wrap:wrap}
+.head h2{font-size:clamp(28px,3.8vw,46px)}
+.head p{color:var(--mut);max-width:44ch;margin:12px 0 0;font-size:15px}
+.strip{display:grid;grid-template-columns:repeat(4,1fr);gap:1px;background:var(--line);border:1px solid var(--line);border-radius:16px;overflow:hidden}
+.strip div{background:var(--bg2);padding:26px 20px}
+.strip b{display:block;font-family:var(--disp);font-size:30px;line-height:1}
+.strip span{font-size:11px;letter-spacing:.12em;text-transform:uppercase;color:var(--mut)}
+.rooms{display:grid;grid-template-columns:repeat(3,1fr);gap:20px}
+.room{background:var(--card);border:1px solid var(--line);border-radius:16px;overflow:hidden;display:flex;flex-direction:column;transition:.28s}
+.room:hover{border-color:rgba(201,118,75,.5);transform:translateY(-4px)}
+.room .ph{aspect-ratio:16/10;position:relative;background:#20252D;overflow:hidden}
+.room .ph img{width:100%;height:100%;object-fit:cover}
+.room .ph .ph-empty{position:absolute;inset:0;display:grid;place-items:center;font-size:10.5px;letter-spacing:.14em;text-transform:uppercase;color:#79808A}
+.room .bd{padding:22px;display:flex;flex-direction:column;gap:9px;flex:1}
+.room h3{font-size:20px}
+.room p{margin:0;color:var(--mut);font-size:13.8px}
+.chips{display:flex;flex-wrap:wrap;gap:6px;margin-top:4px}
+.chip{font-size:10.5px;letter-spacing:.05em;text-transform:uppercase;color:#C6CCD4;border:1px solid var(--line);padding:4px 8px;border-radius:6px}
+.room .ft{margin-top:auto;padding-top:16px;border-top:1px solid var(--line);display:flex;justify-content:space-between;align-items:center;gap:10px}
+.room .ft b{font-family:var(--disp);font-size:15px}
+.room .ft small{display:block;color:var(--mut);font-size:11px}
+.svc{display:grid;grid-template-columns:repeat(4,1fr);gap:14px}
+.svc div{background:var(--bg2);border:1px solid var(--line);border-radius:14px;padding:22px 18px;transition:.25s}
+.svc div:hover{background:#1B2028}
+.svc svg{stroke:var(--copper);fill:none;stroke-width:1.5;margin-bottom:12px}
+.svc b{display:block;font-size:14.5px;margin-bottom:4px}
+.svc span{font-size:12.8px;color:var(--mut)}
+.gal{display:grid;grid-template-columns:repeat(4,1fr);grid-auto-rows:170px;gap:10px}
+.gal figure{margin:0;position:relative;overflow:hidden;border-radius:12px;cursor:pointer;background:#20252D}
 .gal figure img{width:100%;height:100%;object-fit:cover;transition:.6s}
-.gal figure:hover img{transform:scale(1.05)}
-.gal .wide{grid-column:span 2;grid-row:span 2}
-.gal figcaption{position:absolute;left:12px;bottom:10px;z-index:2;font-size:10.5px;letter-spacing:.14em;text-transform:uppercase;color:#4A3F2C;background:rgba(255,255,255,.85);padding:5px 9px}
-.quote{background:var(--sand)}
-.quote .wrap{display:grid;grid-template-columns:1fr auto;gap:50px;align-items:center}
-.quote blockquote{margin:0;font-family:var(--serif);font-size:clamp(22px,3vw,34px);line-height:1.25;max-width:26ch}
-.quote cite{display:block;font-style:normal;font-size:12px;letter-spacing:.14em;text-transform:uppercase;color:var(--muted);margin-top:22px}
-.rating{text-align:center;border-left:1px solid rgba(18,32,31,.15);padding-left:50px}
-.rating b{font-family:var(--serif);font-size:58px;line-height:1}
-.rating span{display:block;font-size:11.5px;letter-spacing:.12em;text-transform:uppercase;color:var(--muted);margin-top:8px}
-.info{display:grid;grid-template-columns:1fr 1fr;gap:70px}
-.info h2{font-size:clamp(30px,4vw,48px);margin-bottom:26px}
-dl{margin:0;display:grid;gap:18px}
-dl div{border-bottom:1px solid var(--line);padding-bottom:14px}
-dt{font-size:10.5px;letter-spacing:.18em;text-transform:uppercase;color:var(--muted);margin-bottom:5px}
-dd{margin:0;font-size:16px}
-dd a:hover{color:var(--teal-2);border-bottom:1px solid var(--gold)}
-.mapbox{background:#fff;border:1px solid var(--line);padding:34px;display:flex;flex-direction:column;justify-content:center;height:100%}
-.mapbox svg{stroke:var(--teal);fill:none;stroke-width:1.2}
-.mapbox p{margin:16px 0 6px;font-family:var(--serif);font-size:22px}
-.mapbox small{color:var(--muted);font-size:13.5px;display:block;margin-bottom:20px}
-footer{background:#0A2B2C;color:rgba(237,227,210,.75);padding:66px 0 34px;font-size:13.5px}
-.foot{display:grid;grid-template-columns:1.4fr 1fr 1fr 1fr;gap:34px}
-.foot b{display:block;color:#F3EADA;font-family:var(--serif);font-size:16px;letter-spacing:.1em;margin-bottom:12px;font-weight:400}
+.gal figure:hover img{transform:scale(1.07)}
+.gal .big{grid-column:span 2;grid-row:span 2}
+.gal figcaption{position:absolute;left:10px;bottom:8px;font-size:10px;letter-spacing:.12em;text-transform:uppercase;background:rgba(10,12,15,.7);padding:4px 8px;border-radius:5px}
+.ev{display:grid;grid-template-columns:1fr 1fr;gap:44px;align-items:center}
+.ev ul{margin:22px 0 0;padding:0;list-style:none;display:grid;gap:13px}
+.ev li{display:flex;gap:11px;font-size:14.5px;color:#C3C9D1}
+.ev li::before{content:"";width:7px;height:7px;border-radius:50%;background:var(--copper);flex:none;margin-top:8px}
+.ev img{border-radius:16px;border:1px solid var(--line)}
+.avis{background:var(--bg2);border-top:1px solid var(--line);border-bottom:1px solid var(--line)}
+.avis .row{display:grid;grid-template-columns:auto 1fr auto;gap:40px;align-items:center}
+.score{font-family:var(--disp);font-size:64px;line-height:1}
+.score span{font-size:18px;color:var(--mut)}
+.avis p{color:#C3C9D1;margin:0;font-size:15px;max-width:52ch}
+.faq{max-width:840px}
+.faq details{border-bottom:1px solid var(--line);padding:18px 0}
+.faq summary{cursor:pointer;font-weight:600;font-size:15.5px;list-style:none;display:flex;justify-content:space-between;gap:16px}
+.faq summary::-webkit-details-marker{display:none}
+.faq summary::after{content:"+";color:var(--copper);font-size:20px;line-height:1}
+.faq details[open] summary::after{content:"–"}
+.faq p{color:var(--mut);font-size:14.2px;margin:10px 0 0}
+.contact{display:grid;grid-template-columns:1fr 1fr;gap:48px}
+form.cf{display:grid;gap:12px;background:var(--card);border:1px solid var(--line);border-radius:16px;padding:24px}
+form.cf input,form.cf textarea,form.cf select{font:inherit;font-size:14px;padding:12px;border:1px solid rgba(255,255,255,.12);border-radius:10px;background:#101318;color:var(--ink);width:100%}
+form.cf textarea{min-height:96px;resize:vertical}
+dl{margin:0;display:grid;gap:16px}
+dl div{border-bottom:1px solid var(--line);padding-bottom:13px}
+dt{font-size:10px;letter-spacing:.16em;text-transform:uppercase;color:var(--mut);margin-bottom:4px}
+dd{margin:0;font-size:15.5px}
+footer{border-top:1px solid var(--line);padding:56px 0 30px;color:var(--mut);font-size:13px}
+.foot{display:grid;grid-template-columns:1.5fr 1fr 1fr 1fr;gap:30px}
+.foot b{display:block;color:var(--ink);font-family:var(--disp);font-size:14px;letter-spacing:.12em;margin-bottom:11px}
 .foot a{display:block;padding:3px 0}
-.foot a:hover{color:#EAD6AE}
-.legal{margin-top:46px;padding-top:22px;border-top:1px solid rgba(237,227,210,.16);display:flex;justify-content:space-between;gap:20px;flex-wrap:wrap;font-size:11.5px;color:rgba(237,227,210,.55)}
-.callbar{display:none;position:fixed;bottom:0;left:0;right:0;z-index:70;background:#0A2B2C;padding:10px 12px;gap:10px}
-.callbar a{flex:1;text-align:center;padding:13px 8px;font-size:12px;font-weight:600;letter-spacing:.1em;text-transform:uppercase}
-.callbar .p{background:var(--gold);color:#241C05}
-.callbar .s{border:1px solid rgba(237,227,210,.4);color:#F3EADA}
-.sheet{position:fixed;inset:0;z-index:90;background:rgba(8,32,33,.55);display:none;place-items:center;padding:20px}
-.sheet.open{display:grid}
-.card{background:#fff;max-width:440px;width:100%;padding:32px;position:relative}
-.card h3{font-size:26px;margin-bottom:12px}
-.card p{color:var(--muted);font-size:14.5px;margin:0 0 18px}
-.card pre{white-space:pre-wrap;font:inherit;font-size:13.5px;background:#F6F2EA;padding:16px;margin:0 0 18px;border-left:2px solid var(--gold)}
-.card .row{display:flex;gap:10px;flex-wrap:wrap}
-.x{position:absolute;top:12px;right:14px;border:0;background:none;font-size:24px;cursor:pointer;color:var(--muted)}
-.rv{opacity:0;transform:translateY(18px);transition:.7s ease}
+.foot a:hover{color:var(--copper2)}
+.legal{margin-top:40px;padding-top:20px;border-top:1px solid var(--line);display:flex;justify-content:space-between;gap:18px;flex-wrap:wrap;font-size:11.5px}
+.bar{display:none;position:fixed;left:0;right:0;bottom:0;z-index:90;padding:9px 10px;gap:9px;background:rgba(14,16,19,.96);border-top:1px solid var(--line)}
+.bar a{flex:1;text-align:center;padding:13px 6px;border-radius:10px;font-size:12px;font-weight:700;letter-spacing:.08em;text-transform:uppercase}
+.bar .a{background:var(--copper);color:#17100A}
+.bar .b{border:1px solid rgba(255,255,255,.22)}
+.modal{position:fixed;inset:0;z-index:120;background:rgba(6,7,9,.72);display:none;place-items:center;padding:18px;backdrop-filter:blur(4px)}
+.modal.open{display:grid}
+.sheet{background:#171B21;border:1px solid var(--line);border-radius:18px;max-width:460px;width:100%;padding:28px;position:relative}
+.sheet h3{font-size:22px;margin-bottom:8px}
+.sheet p{color:var(--mut);font-size:14px;margin:0 0 16px}
+.sheet pre{white-space:pre-wrap;font:inherit;font-size:13.5px;background:#101318;border:1px solid var(--line);border-radius:10px;padding:15px;margin:0 0 16px;color:#DDE1E6}
+.sheet .row{display:flex;gap:9px;flex-wrap:wrap}
+.x{position:absolute;top:10px;right:12px;background:none;border:0;color:var(--mut);font-size:24px;cursor:pointer}
+.lb{position:fixed;inset:0;z-index:130;background:rgba(6,7,9,.94);display:none;place-items:center;padding:20px}
+.lb.open{display:grid}
+.lb img{max-width:94vw;max-height:88vh;border-radius:10px}
+.lb button{position:absolute;top:16px;right:20px;background:none;border:0;color:#fff;font-size:30px;cursor:pointer}
+.rv{opacity:0;transform:translateY(16px);transition:.65s}
 .rv.in{opacity:1;transform:none}
-@media(max-width:980px){
-.links{display:none}
-.intro,.info,.quote .wrap{grid-template-columns:1fr;gap:38px}
-.rooms,.exp{grid-template-columns:1fr}
-.gal{grid-template-columns:repeat(2,1fr);grid-auto-rows:150px}
-.rating{border:0;padding:0;text-align:left}
+@media(max-width:1000px){
+.hero-grid,.ev,.contact,.avis .row{grid-template-columns:1fr;gap:30px}
+.collage{grid-template-rows:160px 160px}
+.rooms,.svc,.strip{grid-template-columns:1fr 1fr}
+.gal{grid-template-columns:1fr 1fr;grid-auto-rows:140px}
+.nav .lk{display:none}
+.bform{grid-template-columns:1fr 1fr}
+.bform .btn{grid-column:span 2}
 .foot{grid-template-columns:1fr 1fr}
-.book form{grid-template-columns:1fr 1fr}
-.book form .btn{grid-column:span 2}
-section{padding:74px 0}
-.callbar{display:flex}
-footer{padding-bottom:86px}
-.hero{min-height:78vh}
+section{padding:64px 0}
+.bar{display:flex}
+footer{padding-bottom:92px}
 }
+@media(max-width:560px){.rooms,.svc,.strip{grid-template-columns:1fr}}
 </style>
 </head>
 <body>
-<div class="demo">Maquette de démonstration · tarifs, photos et capacités des salles à confirmer avec l'hôtel</div>
+<div class="demo">Maquette de démonstration · tarifs et capacités à confirmer avec l'hôtel</div>
 
-<header id="top">
+<header id="hdr">
   <div class="wrap nav">
-    <a class="brand" href="#top"><b>ROYAL BEACH</b><i>Hôtel · Ouagadougou</i></a>
-    <nav class="links">
-      <a href="#chambres">Chambres</a>
-      <a href="#experiences">L'hôtel</a>
-      <a href="#evenements">Événements</a>
-      <a href="#galerie">Galerie</a>
-      <a href="#contact">Contact</a>
-    </nav>
+    <a class="logo" href="#top">
+      <span class="m">RB</span>
+      <span><b>ROYAL BEACH</b><small>Hôtel · Ouagadougou</small></span>
+    </a>
+    <a class="lk" href="#chambres">Chambres</a>
+    <a class="lk" href="#services">Services</a>
+    <a class="lk" href="#evenements">Événements</a>
+    <a class="lk" href="#galerie">Galerie</a>
+    <a class="lk" href="#faq">FAQ</a>
     <a class="btn sm" href="#reserver">Réserver</a>
   </div>
 </header>
 
-<section class="hero" style="padding:0">
-  <img src="assets/facade.jpg" alt="Façade du Royal Beach Hotel à Dassasgo, Ouagadougou" fetchpriority="high">
-  <div class="wrap hero-in">
-    <p class="eyebrow">Dassasgo · Échangeur de l'Est · Ouagadougou</p>
-    <h1>129 chambres, une piscine, et le calme de Dassasgo.</h1>
-    <p>Un hôtel pensé pour ceux qui travaillent à Ouagadougou : réception ouverte toute la nuit, restaurant sur place, salles de réunion, et un parking où l'on entre sans tourner.</p>
-    <div class="hero-cta">
-      <a class="btn gold" href="#reserver">Vérifier les disponibilités</a>
-      <a class="btn line" style="color:#F7F1E6;border-color:rgba(247,241,230,.45)" href="tel:+22625365222">Appeler la réception</a>
-    </div>
-  </div>
-  <span class="scroll-cue">Défiler</span>
-</section>
-
-<div class="wrap book" id="reserver">
-  <form id="bookForm" novalidate>
-    <div class="f"><label for="in">Arrivée</label><input id="in" type="date" required></div>
-    <div class="f"><label for="out">Départ</label><input id="out" type="date" required></div>
-    <div class="f"><label for="room">Chambre</label>
-      <select id="room">
-        <option>Standard · 1 personne</option>
-        <option selected>Standard · 2 personnes</option>
-        <option>Supérieure · 2 personnes</option>
-        <option>Suite</option>
-        <option>Je ne sais pas encore</option>
-      </select>
-    </div>
-    <div class="f"><label for="guests">Voyageurs</label>
-      <select id="guests"><option>1</option><option selected>2</option><option>3</option><option>4</option><option>5 et plus</option></select>
-    </div>
-    <button class="btn" type="submit">Demander</button>
-  </form>
-</div>
-
-<section>
-  <div class="wrap intro">
-    <div class="rv">
-      <p class="kick">L'établissement</p>
-      <h2 style="font-size:clamp(30px,4.2vw,50px);margin-bottom:24px">Un hôtel de passage, pas un hôtel de vitrine.</h2>
-      <p>Le Royal Beach se trouve au pied de l'échangeur de l'Est, à Dassasgo. On y vient pour un séjour d'affaires, un séminaire, ou une nuit avant un vol — et on y reste parce que tout est sur place.</p>
-      <p>Cent vingt-neuf chambres, une piscine extérieure avec bassin pour enfants, un restaurant, deux bars. Le petit-déjeuner est servi en buffet dès six heures, ce qui compte quand la journée commence tôt.</p>
-      <p style="margin-bottom:0">Wi-Fi gratuit, parking gratuit sur place, réception ouverte vingt-quatre heures sur vingt-quatre.</p>
-    </div>
-    <div class="stats rv">
-      <div class="stat"><b>129</b><span>Chambres</span></div>
-      <div class="stat"><b>24/24</b><span>Réception</span></div>
-      <div class="stat"><b>4,0</b><span>Note Google · 1 087 avis</span></div>
-      <div class="stat"><b>0 F</b><span>Commission de plateforme</span></div>
-    </div>
-  </div>
-</section>
-
-<section id="chambres" style="background:#fff;border-top:1px solid var(--line);border-bottom:1px solid var(--line)">
-  <div class="wrap">
-    <div class="head rv">
-      <div><p class="kick">Chambres</p><h2>Trois façons de dormir ici.</h2></div>
-      <p>Climatisation, salle de bains privative, télévision, Wi-Fi gratuit. Les tarifs sont communiqués à la réservation : ils changent selon la saison et la durée du séjour.</p>
-    </div>
-    <div class="rooms">
-      <article class="room rv">
-        <div class="img"><img src="assets/chambre.jpg" alt="Chambre du Royal Beach Hotel" loading="lazy"></div>
-        <div class="body">
-          <h3>Standard</h3>
-          <p>La chambre de base, sans mauvaise surprise : lit double, bureau, salle de bains privative.</p>
-          <div class="tags"><span class="tag">Climatisation</span><span class="tag">Wi-Fi</span><span class="tag">TV</span></div>
-          <div class="price"><div><b>Tarif sur demande</b><small>Par nuit, petit-déjeuner inclus</small></div></div>
-        </div>
-      </article>
-      <article class="room rv">
-        <div class="img"><span>Photo à venir</span></div>
-        <div class="body">
-          <h3>Supérieure</h3>
-          <p>Plus d'espace, un coin salon, et la vue sur la piscine plutôt que sur la rue.</p>
-          <div class="tags"><span class="tag">Climatisation</span><span class="tag">Wi-Fi</span><span class="tag">Vue piscine</span></div>
-          <div class="price"><div><b>Tarif sur demande</b><small>Par nuit, petit-déjeuner inclus</small></div></div>
-        </div>
-      </article>
-      <article class="room rv">
-        <div class="img"><span>Photo à venir</span></div>
-        <div class="body">
-          <h3>Suite</h3>
-          <p>Pour un séjour long ou une délégation : chambre séparée, salon, réception des visiteurs.</p>
-          <div class="tags"><span class="tag">Salon</span><span class="tag">Climatisation</span><span class="tag">Wi-Fi</span></div>
-          <div class="price"><div><b>Tarif sur demande</b><small>Par nuit, petit-déjeuner inclus</small></div></div>
-        </div>
-      </article>
-    </div>
-  </div>
-</section>
-
-<section class="band" id="experiences">
-  <div class="wrap">
-    <div class="head rv">
-      <div><p class="kick">Sur place</p><h2>Ce qu'on ne trouve pas dans la chambre.</h2></div>
-      <p>Un hôtel se juge à ce qui se passe quand on en sort : la piscine, la table, le bar du soir.</p>
-    </div>
-    <div class="exp">
-      <article class="rv"><span class="n">01</span><h3>La piscine</h3><p>Bassin extérieur et bassin pour enfants, au calme, à l'écart de la circulation de l'échangeur.</p></article>
-      <article class="rv"><span class="n">02</span><h3>Le restaurant</h3><p>Cuisine locale et internationale, service en chambre, et buffet dès six heures du matin.</p></article>
-      <article class="rv"><span class="n">03</span><h3>Les bars</h3><p>Deux espaces pour recevoir : un verre après une réunion, ou une soirée qui se prolonge.</p></article>
-    </div>
-  </div>
-</section>
-
-<section id="evenements">
-  <div class="wrap">
-    <div class="head rv">
-      <div><p class="kick">Événements</p><h2>Séminaires, mariages, assemblées.</h2></div>
-      <p>Salle de conférence et centre d'affaires sur place. Les capacités et les tarifs de location se confirment directement avec l'hôtel.</p>
-    </div>
-    <div class="rooms">
-      <article class="room rv">
-        <div class="img"><span>Photo à venir</span></div>
-        <div class="body"><h3>Salle de conférence</h3><p>Réunions, formations, assemblées générales. Configuration en théâtre ou en table.</p>
-          <div class="price"><div><b>Sur devis</b><small>Capacité à confirmer</small></div><a class="btn line sm" href="#contact">Demander</a></div></div>
-      </article>
-      <article class="room rv">
-        <div class="img"><span>Photo à venir</span></div>
-        <div class="body"><h3>Réception et mariage</h3><p>Un espace pour recevoir les invités, avec traiteur de l'hôtel et parking sur place.</p>
-          <div class="price"><div><b>Sur devis</b><small>Selon le nombre d'invités</small></div><a class="btn line sm" href="#contact">Demander</a></div></div>
-      </article>
-      <article class="room rv">
-        <div class="img"><span>Photo à venir</span></div>
-        <div class="body"><h3>Séjour de groupe</h3><p>Délégations, missions, équipes projet : tarif dégressif au-delà de dix chambres.</p>
-          <div class="price"><div><b>Sur devis</b><small>À partir de 10 chambres</small></div><a class="btn line sm" href="#contact">Demander</a></div></div>
-      </article>
-    </div>
-  </div>
-</section>
-
-<section id="galerie" style="background:#fff;border-top:1px solid var(--line)">
-  <div class="wrap">
-    <div class="head rv">
-      <div><p class="kick">Galerie</p><h2>L'hôtel, sans retouche.</h2></div>
-      <p>La réception, les chambres, la table, la piscine. Ce sont les photos de l'hôtel, telles quelles.</p>
-    </div>
-    <div class="gal rv">
-      <figure class="wide"><img src="assets/facade.jpg" alt="Façade et enseigne du Royal Beach Hotel" loading="lazy"><figcaption>Façade · Dassasgo</figcaption></figure>
-      <figure><img src="assets/reception.jpg" alt="Réception du Royal Beach Hotel" loading="lazy"><figcaption>Réception</figcaption></figure>
-      <figure><img src="assets/piscine.jpg" alt="Piscine extérieure du Royal Beach Hotel" loading="lazy"><figcaption>Piscine</figcaption></figure>
-      <figure><img src="assets/chambre.jpg" alt="Chambre climatisée" loading="lazy"><figcaption>Chambre</figcaption></figure>
-      <figure><img src="assets/restaurant.jpg" alt="Salle de restaurant de l'hôtel" loading="lazy"><figcaption>Restaurant</figcaption></figure>
-      <figure><img src="assets/couloir.jpg" alt="Couloir des chambres" loading="lazy"><figcaption>Couloir</figcaption></figure>
-    </div>
-  </div>
-</section>
-
-<section class="quote">
-  <div class="wrap">
+<section class="hero" id="top" style="padding-top:56px">
+  <div class="wrap hero-grid">
     <div>
-      <blockquote>« Réserver ici plutôt que sur une plateforme : même prix pour vous, et l'hôtel garde sa commission. »</blockquote>
-      <cite>Réservation directe · Réception 24 h/24</cite>
+      <span class="tag"><i></i>Dassasgo · Échangeur de l'Est</span>
+      <h1>Dormir à Ouagadougou, <em>sans friction.</em></h1>
+      <p class="sub">129 chambres, une piscine, un restaurant, et une réception qui ne ferme jamais. Réservation directe, sans commission de plateforme.</p>
+      <div class="hero-cta">
+        <a class="btn" href="#reserver">Voir les disponibilités</a>
+        <a class="btn ghost" href="tel:+22625365222">+226 25 36 52 22</a>
+      </div>
     </div>
-    <div class="rating"><b>4,0</b><span>1 087 avis Google</span></div>
+    <div class="collage">
+      <figure><img src="assets/facade.jpg" alt="Façade du Royal Beach Hotel"><figcaption>La façade</figcaption></figure>
+      <figure><img src="assets/piscine.jpg" alt="Piscine extérieure"><figcaption>Piscine</figcaption></figure>
+      <figure><img src="assets/reception.jpg" alt="Réception de l'hôtel"><figcaption>Réception</figcaption></figure>
+    </div>
+  </div>
+
+  <div class="wrap booking" id="reserver">
+    <form class="bform" id="bookForm" novalidate>
+      <div class="f"><label for="in">Arrivée</label><input id="in" type="date" required></div>
+      <div class="f"><label for="out">Départ</label><input id="out" type="date" required></div>
+      <div class="f"><label for="room">Catégorie</label>
+        <select id="room"><option>Standard</option><option>Supérieure</option><option>Suite</option><option>Je ne sais pas</option></select>
+      </div>
+      <div class="f"><label for="guests">Voyageurs</label>
+        <select id="guests"><option>1</option><option selected>2</option><option>3</option><option>4</option><option>5 et plus</option></select>
+      </div>
+      <button class="btn" type="submit">Demander</button>
+    </form>
   </div>
 </section>
 
-<section id="contact">
-  <div class="wrap info">
+<section style="padding-top:70px">
+  <div class="wrap strip rv">
+    <div><b>129</b><span>chambres</span></div>
+    <div><b>24/24</b><span>réception</span></div>
+    <div><b>4,0</b><span>1 087 avis Google</span></div>
+    <div><b>0 F</b><span>de commission</span></div>
+  </div>
+</section>
+
+<section id="chambres">
+  <div class="wrap">
+    <div class="head rv">
+      <div><p class="kick">Chambres</p><h2>Trois catégories, une seule adresse.</h2></div>
+      <p>Toutes climatisées, avec salle de bains privative et Wi-Fi. Les tarifs dépendent de la saison : ils sont donnés à la réservation.</p>
+    </div>
+    <div class="rooms">
+      <article class="room rv">
+        <div class="ph"><img src="assets/chambre.jpg" alt="Chambre standard avec lit double"></div>
+        <div class="bd"><h3>Standard</h3><p>Lit double, bureau, salle de bains privative. Ce qu'il faut pour une nuit ou une semaine de travail.</p>
+          <div class="chips"><span class="chip">Climatisation</span><span class="chip">Wi-Fi</span><span class="chip">TV</span></div>
+          <div class="ft"><div><b>Sur demande</b><small>Par nuit</small></div><a class="btn ghost sm" href="#reserver">Demander</a></div>
+        </div>
+      </article>
+      <article class="room rv">
+        <div class="ph"><span class="ph-empty">Photo à venir</span></div>
+        <div class="bd"><h3>Supérieure</h3><p>Plus d'espace et un coin salon. Pour les séjours longs ou les déplacements en famille.</p>
+          <div class="chips"><span class="chip">Climatisation</span><span class="chip">Coin salon</span><span class="chip">Wi-Fi</span></div>
+          <div class="ft"><div><b>Sur demande</b><small>Par nuit</small></div><a class="btn ghost sm" href="#reserver">Demander</a></div>
+        </div>
+      </article>
+      <article class="room rv">
+        <div class="ph"><span class="ph-empty">Photo à venir</span></div>
+        <div class="bd"><h3>Suite</h3><p>Chambre et salon séparés, pour recevoir un visiteur sans faire entrer dans sa chambre.</p>
+          <div class="chips"><span class="chip">Salon</span><span class="chip">Climatisation</span><span class="chip">Wi-Fi</span></div>
+          <div class="ft"><div><b>Sur demande</b><small>Par nuit</small></div><a class="btn ghost sm" href="#reserver">Demander</a></div>
+        </div>
+      </article>
+    </div>
+  </div>
+</section>
+
+<section id="services" style="background:var(--bg2);border-top:1px solid var(--line);border-bottom:1px solid var(--line)">
+  <div class="wrap">
+    <div class="head rv">
+      <div><p class="kick">Services</p><h2>Tout est sur place.</h2></div>
+      <p>Ce qui compte quand on arrive tard, qu'on repart tôt, ou qu'on travaille depuis sa chambre.</p>
+    </div>
+    <div class="svc rv">
+      <div><svg width="26" height="26" viewBox="0 0 24 24"><path d="M3 18h18M6 18V9a6 6 0 0 1 12 0v9M9 6V4M15 6V4"/></svg><b>Réception 24 h/24</b><span>Arrivée à toute heure, départ à toute heure.</span></div>
+      <div><svg width="26" height="26" viewBox="0 0 24 24"><path d="M4 12h16M12 4v16M6 18c3-3 9-3 12 0"/></svg><b>Piscine extérieure</b><span>Bassin adultes et bassin pour enfants.</span></div>
+      <div><svg width="26" height="26" viewBox="0 0 24 24"><path d="M5 3v8a3 3 0 0 0 6 0V3M8 11v10M16 3c-1 2-1 4 0 6v12"/></svg><b>Restaurant</b><span>Cuisine locale et internationale, service en chambre.</span></div>
+      <div><svg width="26" height="26" viewBox="0 0 24 24"><path d="M4 20V9l8-5 8 5v11M9 20v-6h6v6"/></svg><b>Parking gratuit</b><span>Privé, sur place, sans supplément.</span></div>
+      <div><svg width="26" height="26" viewBox="0 0 24 24"><path d="M3 9a15 15 0 0 1 18 0M6 12.5a10 10 0 0 1 12 0M9 16a5 5 0 0 1 6 0M12 19h.01"/></svg><b>Wi-Fi gratuit</b><span>Dans tout l'hôtel.</span></div>
+      <div><svg width="26" height="26" viewBox="0 0 24 24"><path d="M4 6h16v12H4zM8 10h8M8 14h5"/></svg><b>Centre d'affaires</b><span>Impression, photocopie, réunions.</span></div>
+      <div><svg width="26" height="26" viewBox="0 0 24 24"><path d="M7 3h10l3 5-8 13L4 8z"/><path d="M4 8h16M9 3l-2 5 5 13 5-13-2-5"/></svg><b>Deux bars</b><span>Un verre après une réunion, ou plus tard.</span></div>
+      <div><svg width="26" height="26" viewBox="0 0 24 24"><path d="M12 3l2.5 5.5 6 .7-4.4 4.1 1.2 6-5.3-3-5.3 3 1.2-6L3.5 9.2l6-.7z"/></svg><b>Petit-déjeuner buffet</b><span>Servi dès 6 h, avant les départs matinaux.</span></div>
+    </div>
+  </div>
+</section>
+
+<section id="galerie">
+  <div class="wrap">
+    <div class="head rv">
+      <div><p class="kick">Galerie</p><h2>Ce que vous verrez en arrivant.</h2></div>
+      <p>Photos de l'établissement. Cliquez pour agrandir.</p>
+    </div>
+    <div class="gal rv" id="gal">
+      <figure class="big" data-full="assets/facade.jpg"><img src="assets/facade.jpg" alt="Façade" loading="lazy"><figcaption>Façade · Dassasgo</figcaption></figure>
+      <figure data-full="assets/reception.jpg"><img src="assets/reception.jpg" alt="Réception" loading="lazy"><figcaption>Réception</figcaption></figure>
+      <figure data-full="assets/piscine.jpg"><img src="assets/piscine.jpg" alt="Piscine" loading="lazy"><figcaption>Piscine</figcaption></figure>
+      <figure data-full="assets/restaurant.jpg"><img src="assets/restaurant.jpg" alt="Restaurant" loading="lazy"><figcaption>Restaurant</figcaption></figure>
+      <figure data-full="assets/chambre.jpg"><img src="assets/chambre.jpg" alt="Chambre" loading="lazy"><figcaption>Chambre</figcaption></figure>
+      <figure data-full="assets/couloir.jpg"><img src="assets/couloir.jpg" alt="Couloir" loading="lazy"><figcaption>Couloir</figcaption></figure>
+    </div>
+  </div>
+</section>
+
+<section id="evenements" style="background:var(--bg2);border-top:1px solid var(--line);border-bottom:1px solid var(--line)">
+  <div class="wrap ev">
+    <div class="rv">
+      <p class="kick">Groupes & événements</p>
+      <h2 style="font-size:clamp(28px,3.6vw,44px)">Un séminaire de 40 personnes se prépare ici.</h2>
+      <ul>
+        <li>Salle de conférence et centre d'affaires sur place</li>
+        <li>Réception, mariage, assemblée générale</li>
+        <li>Tarif dégressif au-delà de dix chambres</li>
+        <li>Restaurant et parking sur place, sans sortir de l'enceinte</li>
+        <li>Devis sous 24 h ouvrées</li>
+      </ul>
+      <a class="btn" style="margin-top:26px" href="#contact">Demander un devis</a>
+    </div>
+    <img class="rv" src="assets/restaurant.jpg" alt="Salle du restaurant, configuration réception">
+  </div>
+</section>
+
+<section class="avis">
+  <div class="wrap row">
+    <div class="rv"><div class="score">4,0<span>/5</span></div></div>
+    <p class="rv">Note moyenne sur 1 087 avis Google. Un hôtel de passage pour les missions, les séminaires et les escales à Ouagadougou.</p>
+    <a class="btn ghost rv" target="_blank" rel="noopener" href="https://www.google.com/maps/search/?api=1&amp;query=Royal+Beach+Hotel+Ouagadougou">Lire les avis</a>
+  </div>
+</section>
+
+<section id="faq">
+  <div class="wrap">
+    <div class="head rv"><div><p class="kick">Questions</p><h2>Avant de réserver.</h2></div></div>
+    <div class="faq rv">
+      <details><summary>Le petit-déjeuner est-il inclus ?</summary><p>Un buffet est servi chaque matin à partir de 6 h. Son inclusion dans le tarif de la chambre se confirme au moment de la réservation.</p></details>
+      <details><summary>Comment réserver ?</summary><p>Par téléphone au +226 25 36 52 22, la réception répond 24 h/24. Le formulaire de cette page prépare votre demande et vous permet de l'envoyer ou d'appeler directement.</p></details>
+      <details><summary>Y a-t-il un parking ?</summary><p>Oui, un parking privé gratuit sur place.</p></details>
+      <details><summary>Peut-on organiser un séminaire ?</summary><p>Oui. L'hôtel dispose d'une salle de conférence et d'un centre d'affaires. Les capacités et les tarifs de location sont donnés sur devis.</p></details>
+      <details><summary>Quels moyens de paiement ?</summary><p>À confirmer avec la réception : espèces en francs CFA et cartes sont courants dans ce type d'établissement, mais nous ne l'affichons pas sans validation de l'hôtel.</p></details>
+      <details><summary>Peut-on arriver la nuit ?</summary><p>Oui, la réception est ouverte 24 h/24. Prévenez simplement de votre heure d'arrivée pour que la chambre soit prête.</p></details>
+    </div>
+  </div>
+</section>
+
+<section id="contact" style="background:var(--bg2);border-top:1px solid var(--line)">
+  <div class="wrap contact">
     <div class="rv">
       <p class="kick">Nous trouver</p>
-      <h2>Au pied de<br>l'échangeur de l'Est.</h2>
+      <h2 style="font-size:clamp(26px,3.4vw,40px);margin-bottom:24px">Dassasgo, au pied de l'échangeur de l'Est.</h2>
       <dl>
         <div><dt>Adresse</dt><dd>Dassasgo, échangeur de l'Est<br>Ouagadougou, Burkina Faso</dd></div>
         <div><dt>Réception</dt><dd><a href="tel:+22625365222">+226 25 36 52 22</a></dd></div>
         <div><dt>Autres lignes</dt><dd>+226 25 36 52 31 · +226 25 36 52 33</dd></div>
-        <div><dt>Accueil</dt><dd>Ouvert 24 h/24, 7 jours sur 7</dd></div>
+        <div><dt>Accueil</dt><dd>24 h/24, 7 jours sur 7</dd></div>
       </dl>
+      <a class="btn ghost" style="margin-top:24px" target="_blank" rel="noopener" href="https://www.google.com/maps/search/?api=1&amp;query=Royal+Beach+Hotel+Ouagadougou">Ouvrir l'itinéraire</a>
     </div>
-    <div class="rv">
-      <div class="mapbox">
-        <svg width="44" height="44" viewBox="0 0 24 24"><path d="M12 21s7-6.1 7-11a7 7 0 1 0-14 0c0 4.9 7 11 7 11z"/><circle cx="12" cy="10" r="2.6"/></svg>
-        <p>Royal Beach Hotel</p>
-        <small>Dassasgo, à côté de l'échangeur de l'Est. Parking privé gratuit.</small>
-        <a class="btn sm" target="_blank" rel="noopener" href="https://www.google.com/maps/search/?api=1&amp;query=Royal+Beach+Hotel+Ouagadougou">Ouvrir l'itinéraire</a>
-      </div>
-    </div>
+    <form class="cf rv" id="contactForm">
+      <h3 style="font-size:18px;margin-bottom:4px">Écrire à la réception</h3>
+      <input id="cName" placeholder="Votre nom" required>
+      <input id="cPhone" placeholder="Votre téléphone" inputmode="tel">
+      <select id="cSubject"><option>Réservation</option><option>Séminaire ou événement</option><option>Groupe de chambres</option><option>Autre demande</option></select>
+      <textarea id="cMsg" placeholder="Votre message, vos dates, le nombre de personnes"></textarea>
+      <button class="btn" type="submit">Envoyer par WhatsApp</button>
+      <small style="color:var(--mut);font-size:12px">Le message s'ouvre dans WhatsApp, prêt à envoyer à l'hôtel.</small>
+    </form>
   </div>
 </section>
 
 <footer>
   <div class="wrap">
     <div class="foot">
-      <div><b>ROYAL BEACH</b>Dassasgo · Ouagadougou<br>Burkina Faso<br><br>129 chambres · piscine · restaurant</div>
-      <div><b>Réserver</b><a href="tel:+22625365222">+226 25 36 52 22</a><a href="#reserver">Demande de disponibilité</a></div>
-      <div><b>Le site</b><a href="#chambres">Chambres</a><a href="#experiences">L'hôtel</a><a href="#evenements">Événements</a><a href="#galerie">Galerie</a></div>
-      <div><b>Informations</b><a href="#contact">Adresse et accès</a><a href="#contact">Groupes et séminaires</a></div>
+      <div><b>ROYAL BEACH HOTEL</b>Dassasgo · Ouagadougou<br>Burkina Faso<br><br>129 chambres · piscine · restaurant · conférences</div>
+      <div><b>Réserver</b><a href="tel:+22625365222">+226 25 36 52 22</a><a href="#reserver">Demande de disponibilité</a><a href="#contact">Devis événement</a></div>
+      <div><b>Le site</b><a href="#chambres">Chambres</a><a href="#services">Services</a><a href="#galerie">Galerie</a><a href="#faq">FAQ</a></div>
+      <div><b>Informations</b><a href="#contact">Adresse et accès</a><a href="https://www.google.com/maps/search/?api=1&amp;query=Royal+Beach+Hotel+Ouagadougou" target="_blank" rel="noopener">Avis Google</a></div>
     </div>
-    <div class="legal"><span>© 2026 Royal Beach Hotel.</span><span>Maquette — Oueddev, développeur à Ouagadougou · photo : fiche Google de l'établissement</span></div>
+    <div class="legal"><span>© 2026 Royal Beach Hotel.</span><span>Maquette — Oueddev, développeur à Ouagadougou</span></div>
   </div>
 </footer>
 
-<div class="callbar">
-  <a class="s" href="#reserver">Disponibilités</a>
-  <a class="p" href="tel:+22625365222">Appeler</a>
+<div class="bar">
+  <a class="b" href="#reserver">Disponibilités</a>
+  <a class="a" href="tel:+22625365222">Appeler</a>
 </div>
 
-<div class="sheet" id="sheet">
-  <div class="card">
-    <button class="x" id="closeSheet" aria-label="Fermer">×</button>
+<div class="modal" id="modal">
+  <div class="sheet">
+    <button class="x" id="closeM" aria-label="Fermer">×</button>
     <h3>Votre demande</h3>
-    <p>Envoyez-la à la réception par WhatsApp ou par e-mail, ou appelez directement : c'est plus rapide.</p>
+    <p>Envoyez-la à la réception : appel, WhatsApp, ou copier-coller dans un mail.</p>
     <pre id="recap"></pre>
     <div class="row">
-      <a class="btn sm" id="waLink" target="_blank" rel="noopener" href="#">WhatsApp</a>
-      <button class="btn line sm" id="copyBtn" type="button">Copier</button>
-      <a class="btn gold sm" href="tel:+22625365222">Appeler</a>
+      <a class="btn sm" id="wa" target="_blank" rel="noopener" href="#">WhatsApp</a>
+      <button class="btn ghost sm" type="button" id="copy">Copier</button>
+      <a class="btn ghost sm" href="tel:+22625365222">Appeler</a>
     </div>
   </div>
 </div>
 
+<div class="lb" id="lb"><button id="closeL" aria-label="Fermer">×</button><img id="lbImg" src="" alt=""></div>
+
 <script>
 (function(){
-  var h=document.getElementById('top');
-  addEventListener('scroll',function(){h.classList.toggle('on',scrollY>8);},{passive:true});
+  var hdr=document.getElementById('hdr');
+  addEventListener('scroll',function(){hdr.classList.toggle('stuck',scrollY>10)},{passive:true});
+
+  var io=new IntersectionObserver(function(es){es.forEach(function(e){if(e.isIntersecting){e.target.classList.add('in');io.unobserve(e.target)}})},{threshold:.1});
+  document.querySelectorAll('.rv').forEach(function(e){io.observe(e)});
 
   var din=document.getElementById('in'),dout=document.getElementById('out');
   var iso=function(d){return d.toISOString().slice(0,10)};
   var t=new Date();din.min=iso(t);dout.min=iso(t);
-  din.addEventListener('change',function(){
-    if(!din.value)return;
-    var d=new Date(din.value);d.setDate(d.getDate()+1);
-    dout.min=iso(d);if(dout.value&&dout.value<=din.value)dout.value=iso(d);
-  });
-
-  var io=new IntersectionObserver(function(es){es.forEach(function(e){if(e.isIntersecting){e.target.classList.add('in');io.unobserve(e.target)}})},{threshold:.12});
-  document.querySelectorAll('.rv').forEach(function(el){io.observe(el)});
-
-  var sheet=document.getElementById('sheet'),recap=document.getElementById('recap');
-  document.getElementById('closeSheet').onclick=function(){sheet.classList.remove('open')};
-  sheet.onclick=function(e){if(e.target===sheet)sheet.classList.remove('open')};
+  din.onchange=function(){if(!din.value)return;var d=new Date(din.value);d.setDate(d.getDate()+1);dout.min=iso(d);if(dout.value&&dout.value<=din.value)dout.value=iso(d)};
 
   var fr=function(v){if(!v)return '';var p=v.split('-');return p[2]+'/'+p[1]+'/'+p[0]};
+  function nights(a,b){return Math.max(1,Math.round((new Date(b)-new Date(a))/86400000))}
+  var modal=document.getElementById('modal'),recap=document.getElementById('recap');
+  document.getElementById('closeM').onclick=function(){modal.classList.remove('open')};
+  modal.onclick=function(e){if(e.target===modal)modal.classList.remove('open')};
+
+  function open(waText){
+    recap.textContent=waText;
+    document.getElementById('wa').href='https://wa.me/22625365222?text='+encodeURIComponent(waText);
+    modal.classList.add('open');
+  }
+
   document.getElementById('bookForm').addEventListener('submit',function(e){
     e.preventDefault();
-    if(!din.value||!dout.value){alert('Choisissez vos dates d\u2019arrivée et de départ.');return}
-    if(dout.value<=din.value){alert('Le départ doit être après l\u2019arrivée.');return}
-    var msg='Bonjour Royal Beach Hotel,\n\nJe souhaite réserver.\nArrivée : '+fr(din.value)
-      +'\nDépart : '+fr(dout.value)
-      +'\nChambre : '+document.getElementById('room').value
-      +'\nVoyageurs : '+document.getElementById('guests').value
-      +'\n\nPouvez-vous me confirmer la disponibilité et le tarif ?\nMerci.';
-    recap.textContent=msg;
-    document.getElementById('waLink').href='https://wa.me/22625365222?text='+encodeURIComponent(msg);
-    sheet.classList.add('open');
+    if(!din.value||!dout.value){alert("Choisissez vos dates d'arrivée et de départ.");return}
+    if(dout.value<=din.value){alert("Le départ doit être après l'arrivée.");return}
+    var n=nights(din.value,dout.value);
+    open('Bonjour Royal Beach Hotel,\n\nDemande de réservation\n'
+      +'Arrivée : '+fr(din.value)+'\nDépart : '+fr(dout.value)+'\n'
+      +'Nuits : '+n+'\nCatégorie : '+document.getElementById('room').value+'\n'
+      +'Voyageurs : '+document.getElementById('guests').value+'\n\n'
+      +'Pouvez-vous me confirmer la disponibilité et le tarif ?\nMerci.');
   });
 
-  document.getElementById('copyBtn').onclick=function(){
-    navigator.clipboard.writeText(recap.textContent).then(function(){this.textContent='Copié'}.bind(this));
+  document.getElementById('contactForm').addEventListener('submit',function(e){
+    e.preventDefault();
+    var n=document.getElementById('cName').value.trim()||'(nom)';
+    var p=document.getElementById('cPhone').value.trim();
+    var s=document.getElementById('cSubject').value;
+    var m=document.getElementById('cMsg').value.trim();
+    open('Bonjour Royal Beach Hotel,\n\n'+s+'\nNom : '+n+(p?'\nTéléphone : '+p:'')+(m?'\n\n'+m:''));
+  });
+
+  document.getElementById('copy').onclick=function(){
+    var b=this;
+    navigator.clipboard.writeText(recap.textContent).then(function(){b.textContent='Copié';setTimeout(function(){b.textContent='Copier'},1800)});
   };
+
+  var lb=document.getElementById('lb'),lbi=document.getElementById('lbImg');
+  document.querySelectorAll('#gal figure').forEach(function(f){
+    f.onclick=function(){lbi.src=f.getAttribute('data-full');lb.classList.add('open')};
+  });
+  document.getElementById('closeL').onclick=function(){lb.classList.remove('open')};
+  lb.onclick=function(e){if(e.target===lb)lb.classList.remove('open')};
 })();
 </script>
 </body>
