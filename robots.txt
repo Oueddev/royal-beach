@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://oueddev.github.io/royal-beach/sitemap.xml
